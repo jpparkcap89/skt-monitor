@@ -1,0 +1,24 @@
+{
+  "carrier": "SKT",
+  "plan": "예시 요금제",
+  "contractDate": "2026-01-10",
+  "contractType": "신규가입",
+  "commitment": "무약정플랜",
+  "device": "예시 단말",
+  "sms": "기본제공",
+  "checks": [
+    { "checkedAt": "2026-12-05", "period": { "start": "2026-12-01", "end": "2026-12-05" },
+      "data": [ { "name": "기본 데이터", "totalGB": 50, "usedGB": 6.2, "remainingGB": 43.8 },
+                { "name": "통합공유 데이터", "totalGB": 20, "usedGB": 0.4, "remainingGB": 19.6 } ],
+      "voice": [ { "name": "영상·부가전화", "totalMinutes": 300, "usedSeconds": 60, "remainingSeconds": 17940 } ] },
+    { "checkedAt": "2026-12-12", "period": { "start": "2026-12-01", "end": "2026-12-12" },
+      "data": [ { "name": "기본 데이터", "totalGB": 50, "usedGB": 19.5, "remainingGB": 30.5 },
+                { "name": "통합공유 데이터", "totalGB": 20, "usedGB": 1.1, "remainingGB": 18.9 } ],
+      "voice": [ { "name": "영상·부가전화", "totalMinutes": 300, "usedSeconds": 410, "remainingSeconds": 17590 } ] },
+    { "checkedAt": "2026-12-19", "period": { "start": "2026-12-01", "end": "2026-12-19" },
+      "data": [ { "name": "기본 데이터", "totalGB": 50, "usedGB": 33.4, "remainingGB": 16.6 },
+                { "name": "통합공유 데이터", "totalGB": 20, "usedGB": 2.0, "remainingGB": 18.0 } ],
+      "voice": [ { "name": "영상·부가전화", "totalMinutes": 300, "usedSeconds": 820, "remainingSeconds": 17180 } ] }
+  ],
+  "bills": [ { "month": "2026-11", "amount": 21500 } ]
+}
