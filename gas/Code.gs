@@ -32,13 +32,15 @@ function setup() {
     token = Utilities.getUuid().replace(/-/g, '') + Utilities.getUuid().replace(/-/g, '').slice(0, 8);
     props.setProperty('API_TOKEN', token);
   }
+  if (typeof DASHBOARD_URL !== 'undefined') props.setProperty('DASHBOARD_URL', DASHBOARD_URL);
   setupTriggers();
   console.log('접속 토큰: ' + token);
   MailApp.sendEmail({
     to: Session.getEffectiveUser().getEmail(),
     subject: '[내 SKT 모니터] 접속 토큰',
     body: '대시보드 화면에 처음 들어갈 때 아래 토큰을 한 번 입력하세요.\n\n' + token +
-      '\n\n토큰을 바꾸려면 편집기에서 resetToken 을 실행하세요.\n시트: ' + ss.getUrl()
+      '\n\n토큰을 바꾸려면 편집기에서 resetToken 을 실행하세요.\n시트: ' + ss.getUrl() +
+      (typeof DASHBOARD_URL !== 'undefined' ? '\n대시보드: ' + DASHBOARD_URL : '')
   });
   return token;
 }
