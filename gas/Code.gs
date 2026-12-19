@@ -128,7 +128,13 @@ function getSpreadsheet_() {
   const props = PropertiesService.getScriptProperties();
   const id = (typeof SPREADSHEET_ID !== 'undefined' && SPREADSHEET_ID) || props.getProperty('SPREADSHEET_ID');
   let ss;
-  if (id) ss = SpreadsheetApp.openById(id);
+  if (id) {
+    try { ss = SpreadsheetApp.openById(id); }
+    catch (e) {
+      throw new Error('저장할 시트(' + id + ')를 열 수 없습니다. 이 스크립트를 실행하는 계정(' +
+        Session.getEffectiveUser().getEmail() + ')에 그 시트의 편집 권한을 주세요. 원래 오류: ' + e.message);
+    }
+  }
   else {
     ss = SpreadsheetApp.create('SKT 모바일 모니터');
     props.setProperty('SPREADSHEET_ID', ss.getId());

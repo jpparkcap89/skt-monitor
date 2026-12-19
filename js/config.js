@@ -10,7 +10,7 @@
  *   ?source=sheets             Google Sheets
  */
 window.APP_CONFIG = {
-  API_URL: 'https://script.google.com/macros/s/AKfycby0Aot7CDg0S1hyjLjwsT_ejIzjlHDwQ-d1DmFDL8eWh6pOq5KSrz9l9nqr6VoVH_cT_A/exec',
+  API_URL: 'https://script.google.com/a/macros/cap89.com/s/AKfycby0Aot7CDg0S1hyjLjwsT_ejIzjlHDwQ-d1DmFDL8eWh6pOq5KSrz9l9nqr6VoVH_cT_A/exec',
   // 처음 채울 JSON: 앞에서부터 찾아서 있는 파일을 씁니다.
   // data/initial.json 은 실제 데이터라 공개 저장소에 올리지 않습니다(.gitignore).
   seedJson: ['data/initial.json', 'data/sample.json']
